@@ -341,6 +341,7 @@ jupyter>=1.0.0
 ---
 
 ![Ecommerce Project](https://raw.githubusercontent.com/NikitaaMoon/Ecommerce_Python_Project/main/Ecommerce.png)
+![Ecommerce Project](https://github.com/NikitaaMoon/Ecommerce_Python_Project/blob/main/Ecommerce1.png)
 
 ## 📊 Results
 
