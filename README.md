@@ -340,6 +340,8 @@ jupyter>=1.0.0
 
 ---
 
+![Ecommerce Project](https://raw.githubusercontent.com/NikitaaMoon/Ecommerce_Python_Project/main/Ecommerce.png)
+
 ## 📊 Results
 
 ### Key Performance Indicators (KPIs)
